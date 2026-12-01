@@ -6,8 +6,8 @@
   "deviceModel": "V2207",
   "androidVersion": "Android 14 (SDK 34)",
   "appVersion": "v2.1 (337)",
-  "ipAddress": "114.10.132.54",
-  "networkInfo": "PT. INDOSAT Tbk • Kendari • Indonesia",
+  "ipAddress": "2001:448a:7160:4385:acb2:b55a:4254:5bd6",
+  "networkInfo": "Telekomunikasi Indonesia PT • Unaaha • Indonesia",
   "totalLinksUsed": 1,
   "usedLinksList": [
     "https:\/\/vt.tiktok.com\/ZSgxcrPpW\/"
@@ -25,8 +25,16 @@
   "isUninstalled": false,
   "uninstalledAtMillis": 0,
   "firstInstallMillis": 1792923611640,
-  "lastSeenMillis": 1796132971979,
+  "lastSeenMillis": 1796132975601,
   "usageHistory": [
+    {
+      "id": "act_1796132975463",
+      "timestampMillis": 1796132975463,
+      "formattedTime": "01 Des 2026, 21:49:35",
+      "category": "APP_LAUNCH",
+      "actionTitle": "Membuka Aplikasi CatDownloader",
+      "targetValue": "Vivo V2207 (v2.1 (337))"
+    },
     {
       "id": "act_1794897290886",
       "timestampMillis": 1794897290886,
